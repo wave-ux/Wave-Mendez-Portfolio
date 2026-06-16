@@ -1,65 +1,60 @@
 # Assets License
 
-This document specifies the licensing and attribution requirements for all media assets used in the Wave-Mendez-Portfolio project, including pictures, images, and songs.
+This document specifies the licensing and attribution for all media assets used in the Wave-Mendez-Portfolio project.
 
-## Third-Party Media Assets
+## Ownership
 
-### Images & Pictures
-| Asset Name | Source | Creator | License | Attribution Required | URL |
-|-----------|--------|---------|---------|----------------------|-----|
-| | | | | | |
-
-### Songs & Audio
-| Asset Name | Source | Artist/Creator | License | Attribution Required | URL |
-|-----------|--------|-----------------|---------|----------------------|-----|
-| | | | | | |
-
----
-
-## License Types Reference
-
-### Common Licenses
-- **CC0 (Public Domain)** - No attribution required
-- **CC-BY (Creative Commons Attribution)** - Attribution required
-- **CC-BY-SA (Creative Commons Attribution-ShareAlike)** - Attribution required, derivative works must use same license
-- **CC-BY-NC (Creative Commons Attribution-NonCommercial)** - Attribution required, non-commercial use only
-- **CC-BY-NC-SA** - Attribution required, non-commercial use only, share alike
-- **MIT License** - Permissive, attribution appreciated
-- **Apache 2.0** - Permissive, attribution appreciated
-- **All Rights Reserved** - Limited use, check permissions
-
----
-
-## Attribution Guidelines
-
-For each asset used, please ensure:
-
-1. **Credit the Creator** - Include the original creator's name
-2. **Link to Source** - Provide a link to the original asset or creator's website
-3. **Specify License** - Clearly state which license applies
-4. **Comply with Terms** - Follow any specific attribution format requested by the license
-
-### Example Attribution Format
-
-```
-"[Asset Name]" by [Creator Name]
-License: [License Type]
-Source: [URL]
-```
+All pictures, images, and songs in this project are **original works owned by Wave Mendez** unless otherwise stated.
 
 ---
 
 ## Asset Organization
 
 Assets are organized in the following directory structure:
-- `/assets/images/` - All pictures and images
-- `/assets/audio/` - All songs and audio files
+- `/assets/images/` - Pictures and images
+- `/assets/audio/` - Songs and audio files
+
+---
+
+## License Terms
+
+### Original Assets (Wave Mendez)
+
+All original media assets created by Wave Mendez are available under the following terms:
+
+**For Commercial Use:**
+- Please contact Wave Mendez for permission and licensing inquiries
+
+**For Attribution:**
+- Attribution to "Wave Mendez" is appreciated but not required
+
+**Usage Restrictions:**
+- These assets are part of this portfolio project
+- Unauthorized reproduction or distribution is not permitted without express written consent
+
+---
+
+## Third-Party Assets (if any)
+
+If any third-party assets are used, they will be listed below with their respective licenses and attribution requirements:
+
+| Asset Name | Creator | License | Attribution Required | URL |
+|-----------|---------|---------|----------------------|-----|
+| | | | | |
+
+---
+
+## Contact
+
+For inquiries about asset licensing, usage rights, or permissions, please contact:
+- **Wave Mendez**
+- GitHub: [@wave-ux](https://github.com/wave-ux)
 
 ---
 
 ## Disclaimer
 
-All assets in this project are used in compliance with their respective licenses. If you believe any asset has been used in violation of its license, please open an issue or contact the repository owner.
+These assets are intellectual property of Wave Mendez. Unauthorized use, reproduction, or distribution without permission is prohibited.
 
 ---
 
